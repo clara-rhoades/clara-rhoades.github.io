@@ -3161,7 +3161,8 @@ body.landing #projects-banner {
 /* Footer */
 
 	#footer {
-		background: #f0f0f0;
+		background: #1C2541;
+		color: #E6EDF7;
 		padding: 4em 0 6em 0;
 		text-align: center;
 	}
