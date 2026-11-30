@@ -3211,6 +3211,7 @@ body.landing #projects-banner {
 
 	#cta {
 		background: #E6EDF7;
+		border-radius: 6px;
 		color: #1C2541;
 		padding: 3.5em 0 4em 0;
 		text-align: center;
