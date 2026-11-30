@@ -3177,6 +3177,7 @@ body.landing #projects-banner {
 		}
 
 			#footer .icons a:hover {
+				color: #EAA7C7;
 				opacity: 1;
 			}
 
@@ -4092,6 +4093,10 @@ body.landing #projects-banner {
 
 .accent-divider {
 	color: #EAA7C7;
+}
+
+.credentials {
+	font-size: 0.85em;
 }
 
 #featured-projects-tiles {
