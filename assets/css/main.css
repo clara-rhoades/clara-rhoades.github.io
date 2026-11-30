@@ -145,11 +145,11 @@
 	}
 
 	body {
-		background: #f5f5f5;
+		background: #F4F6FA;
 	}
 
 	body, input, select, textarea {
-		color: #5A5D46;
+		color: #1C2541;
 		font-family: "Raleway-Medium";
 		font-size: 16pt;
 		font-weight: 300;
@@ -163,7 +163,7 @@
 		-ms-transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
 		transition: color 0.2s ease-in-out, border-bottom-color 0.2s ease-in-out;
 		border-bottom: dotted 1px;
-		color: #e89980;
+		color: #2A4FB5;
 		text-decoration: none;
 	}
 
@@ -172,7 +172,7 @@
 		}
 
 	strong, b {
-		color: #5A5D46;
+		color: #1C2541;
 		font-weight: 400;
 	}
 
@@ -185,7 +185,7 @@
 	}
 
 	h1, h2, h3, h4, h5, h6 {
-		color: #5A5D46;
+		color: #1C2541;
 		font-weight: 300;
 		line-height: 1em;
 		margin: 0 0 0.5em 0;
@@ -241,7 +241,7 @@
 
 	hr {
 		border: 0;
-		border-bottom: solid 2px #E0D9C8;
+		border-bottom: solid 2px #E6EDF7;
 		margin: 2em 0;
 	}
 
@@ -250,7 +250,7 @@
 		}
 
 	blockquote {
-		border-left: solid 4px #E0D9C8;
+		border-left: solid 4px #E6EDF7;
 		font-style: italic;
 		margin: 0 0 2em 0;
 		padding: 0.5em 0 0.5em 2em;
@@ -2059,7 +2059,7 @@
 	}
 
 	header p {
-		color: #92947C;
+		color: #5B6B8C;
 		position: relative;
 		margin: 0 0 1.5em 0;
 		font-style: italic;
@@ -2096,8 +2096,8 @@
 
 		header.major p {
 			display: inline-block;
-			border-top: solid 2px #D2C0AA;
-			color: #92947C;
+			border-top: solid 2px #C3D1E6;
+			color: #5B6B8C;
 			margin: 1.5em 0 0 0;
 			padding: 1.5em 0 0 0;
 			font-style: normal;
@@ -2106,9 +2106,9 @@
 /* Box */
 
 	.box {
-		background: #E0D9C8;
+		background: #E6EDF7;
 		border-radius: 6px;
-		box-shadow: 0 3px 0 0 #D2C0AA;
+		box-shadow: 0 3px 0 0 #C3D1E6;
 		margin: 0 0 2em 0;
 		padding: 3em;
 	}
@@ -2126,7 +2126,7 @@
 		}
 
 		.box.features .features-row {
-			border-top: solid 2px #D2C0AA;
+			border-top: solid 2px #C3D1E6;
 			position: relative;
 		}
 
@@ -2151,7 +2151,7 @@
 				}
 
 					.box.features .features-row section:nth-child(2n):before {
-						background: #D2C0AA;
+						background: #C3D1E6;
 						content: '';
 						display: block;
 						height: 100%;
@@ -2606,7 +2606,7 @@
 		background-color: #666;
 		border-radius: 6px;
 		border: 0;
-		color: #E0D9C8;
+		color: #E6EDF7;
 		cursor: pointer;
 		display: inline-block;
 		font-weight: 400;
@@ -2705,7 +2705,7 @@
 		input[type="reset"].primary,
 		input[type="button"].primary,
 		.button.primary {
-			background-color: #707258; /*button main color here!!! */
+			background-color: #2A4FB5; /*button main color here!!! */
 			color: #ffffff !important;
 		}
 
@@ -2713,14 +2713,14 @@
 			input[type="reset"].primary:hover,
 			input[type="button"].primary:hover,
 			.button.primary:hover {
-				background-color: #B5B7A1;
+				background-color: #4A6FD6;
 			}
 
 			input[type="submit"].primary:active,
 			input[type="reset"].primary:active,
 			input[type="button"].primary:active,
 			.button.primary:active {
-				background-color: #92947C;
+				background-color: #1E3A8A;
 			}
 
 		input[type="submit"].disabled, input[type="submit"]:disabled,
@@ -2788,7 +2788,7 @@
 	}
 
 	#header {
-		background: #5A5D46;
+		background: #1C2541;
 		color: #bbb;
 		cursor: default;
 		height: 3.25em;
@@ -2866,7 +2866,7 @@
 					}
 
 					#header nav > ul > li.active a:not(.button) {
-						background-color: #5A5D46;
+						background-color: #1C2541;
 					}
 
 					#header nav > ul > li .button {
@@ -2986,7 +2986,7 @@
 			}
 
 			.dropotron li.active > a, .dropotron li.active > span, .dropotron li:hover > a, .dropotron li:hover > span {
-				background: #B5B7A1;
+				background: #2A4FB5;
 				color: #ffffff;
 			}
 
@@ -3019,7 +3019,7 @@
 
 	#banner {
 		background-attachment: scroll,							fixed;
-		background-color: #B5B7A1; /* Clary Sage */;
+		background-color: #1C2541; /* Clary Sage */;
 		background-image: url("images/overlay.png"), url(../../images/abs.webp);
 		background-position: top left,						center center;
 		background-repeat: repeat,							no-repeat;
@@ -3081,7 +3081,7 @@
 			#banner input[type="reset"].primary,
 			#banner input[type="button"].primary,
 			#banner .button.primary {
-				background: #E0D9C8;
+				background: #E6EDF7;
 				color: #666 !important;
 			}
 
@@ -3089,7 +3089,7 @@
 			#banner input[type="reset"].primary:hover,
 			#banner input[type="button"].primary:hover,
 			#banner .button.primary:hover {
-				background: #5A5D46; /* Secret Garden */
+				background: #1C2541; /* Secret Garden */
 				color: #fff !important; /* Optional: to ensure text is visible */
 			}
 
@@ -3107,13 +3107,13 @@
 
 			#main > header h2 {
 				font-size: 2.75em;
-				color: #5A5D46;
+				color: #1C2541;
 				margin: 0;
 			}
 
 			#main > header p {
-				border-top: solid 2px #E0D9C8;
-				color: #92947C;
+				border-top: solid 2px #E6EDF7;
+				color: #5B6B8C;
 				display: inline-block;
 				font-style: normal;
 				margin: 1em 0 0 0;
@@ -3144,8 +3144,8 @@
 		}
 
 		#projects-banner > header p {
-			border-top: solid 2px #E0D9C8;
-			color: #92947C;
+			border-top: solid 2px #E6EDF7;
+			color: #5B6B8C;
 			display: inline-block;
 			font-style: normal;
 			margin: 1em 0 0 0;
@@ -3208,8 +3208,8 @@ body.landing #projects-banner {
 /* CTA */
 
 	#cta {
-		background: #E0D9C8;
-		color: #5A5D46;
+		background: #E6EDF7;
+		color: #1C2541;
 		padding: 3.5em 0 4em 0;
 		text-align: center;
 	}
@@ -3229,7 +3229,7 @@ body.landing #projects-banner {
 		#cta input[type="button"],
 		#cta .button.primary:hover {
 			box-shadow: none;
-			background: #5A5D46;
+			background: #1C2541;
 			color: #fff !important;
 		}
 
@@ -3491,7 +3491,7 @@ body.landing #projects-banner {
 				top: 0;
 				width: 275px;
 				z-index: 10002;
-				background: #5A5D46;
+				background: #1C2541;
 				color: #bbb;
 			}
 
@@ -3951,15 +3951,15 @@ body.landing #projects-banner {
                 }
 
         .tiles article.style1 > .image:before {
-            background-color: #B5B7A1;
+            background-color: #2A4FB5;
         }
 
         .tiles article.style2 > .image:before {
-            background-color: #E0D9C8;
+            background-color: #E6EDF7;
         }
 
         .tiles article.style3 > .image:before {
-            background-color: #B5B7A1;
+            background-color: #2A4FB5;
         }
 
         .tiles article.style4 > .image:before {
@@ -4137,15 +4137,15 @@ body.landing #projects-banner {
 	-webkit-appearance: none;
 	-ms-appearance: none;
 	appearance: none;
-	background-color: #5A5D46;
+	background-color: #1C2541;
 	-moz-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
 	-webkit-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
 	-ms-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
 	transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
-	background-color: #5A5D46;
+	background-color: #1C2541;
 	border-radius: 6px;
 	border: 0;
-	color: #E0D9C8;
+	color: #E6EDF7;
 	cursor: pointer;
 	display: inline-block;
 	font-weight: 400;
