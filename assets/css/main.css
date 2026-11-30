@@ -4086,6 +4086,10 @@ body.landing #projects-banner {
 
 /* Custom Styles */ 
 
+.accent-divider {
+	color: #EAA7C7;
+}
+
 #featured-projects-tiles {
     margin-bottom: 70px;
 	margin-top: 0px;
