@@ -3212,6 +3212,7 @@ body.landing #projects-banner {
 	#cta {
 		background: #E6EDF7;
 		border-radius: 6px;
+		box-shadow: 0 3px 0 0 #C3D1E6;
 		color: #1C2541;
 		padding: 3.5em 0 4em 0;
 		text-align: center;
@@ -3242,8 +3243,11 @@ body.landing #projects-banner {
 			color: #1C2541 !important;
 		}
 
+			#cta .button.primary:hover,
 			#cta .button:not(.primary):hover {
-				background-color: rgba(28, 37, 65, 0.08);
+				background-color: #EAA7C7;
+				box-shadow: inset 0 0 0 2px #EAA7C7;
+				color: #1C2541 !important;
 			}
 
 		#cta input[type="text"],
