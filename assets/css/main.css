@@ -2096,7 +2096,7 @@
 
 		header.major p {
 			display: inline-block;
-			border-top: solid 2px #C3D1E6;
+			border-top: solid 2px #D9368B;
 			color: #5B6B8C;
 			margin: 1.5em 0 0 0;
 			padding: 1.5em 0 0 0;
@@ -2108,7 +2108,7 @@
 	.box {
 		background: #E6EDF7;
 		border-radius: 6px;
-		box-shadow: 0 3px 0 0 #C3D1E6;
+		box-shadow: 0 3px 0 0 #D9368B;
 		margin: 0 0 2em 0;
 		padding: 3em;
 	}
@@ -3020,7 +3020,7 @@
 	#banner {
 		background-attachment: scroll,							fixed;
 		background-color: #1C2541; /* Clary Sage */;
-		background-image: url("images/overlay.png"), url(../../images/abs.webp);
+		background-image: url("images/overlay.png"), url(../../images/abs.png);
 		background-position: top left,						center center;
 		background-repeat: repeat,							no-repeat;
 		background-size: auto,							cover;
@@ -3955,7 +3955,7 @@ body.landing #projects-banner {
         }
 
         .tiles article.style2 > .image:before {
-            background-color: #E6EDF7;
+            background-color: #2A4FB5;
         }
 
         .tiles article.style3 > .image:before {
